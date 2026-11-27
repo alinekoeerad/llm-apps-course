@@ -177,8 +177,8 @@ class AdvancedLibreRetriever:
     def retrieve(
         self,
         query: str,
-        top_k: int = 5,
-        rerank: bool = True
+        top_k: int = 8,
+        rerank: bool = False
     ) -> List[Dict[str, Any]]:
         """
         End-to-end retrieval pipeline:
