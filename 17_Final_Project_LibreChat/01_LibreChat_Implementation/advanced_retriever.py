@@ -150,8 +150,7 @@ class AdvancedLibreRetriever:
             f"User Persian Query: '{cleaned_query}'\n"
             "Return valid JSON with:\n"
             "1. 'english_query': natural English translation of the question.\n"
-            "2. 'keywords': 3-5 crucial English keywords and proper nouns (names, services, technologies).\n"
-            'Example: {"english_query": "What map service does Stallman suggest instead of Google Maps?", "keywords": "Richard Stallman Google Maps alternative OpenStreetMap navigation"}\n'
+            "2. 'keywords': 1 or 2 highly specific key phrases or entity names for exact search (e.g. 'Google Maps', 'LinkedIn', 'Transmeta', 'Hacker Manifesto'). Avoid generic words.\n"
             "Return ONLY the JSON object:"
         )
         
@@ -194,34 +193,56 @@ class AdvancedLibreRetriever:
         eng_q = expanded["english_query"]
         combined_q = expanded["bilingual_combined"]
         
-        # Step 2: Retrieve Candidates via EnsembleRetriever
-        # Pass 1: Original query (strongly matches Persian PDF and Books)
+        # Step 2: Multi-Pass Retrieval via EnsembleRetriever
+        # Pass 1: Original Persian query (matches Persian PDF & Web Book)
         docs_orig = self.ensemble_retriever.invoke(orig_q)
         
-        # Pass 2: Bilingual combined query (strongly matches English HTML articles)
-        docs_bilingual = []
+        # Pass 2: English translated query (matches English HTML articles)
+        docs_eng = []
         if eng_q:
-            docs_bilingual = self.ensemble_retriever.invoke(combined_q)
+            docs_eng = self.ensemble_retriever.invoke(eng_q)
             
-        # Step 3: Candidate Fusion & Initial RRF Scoring
-        # RRF formula: Score = sum( 1 / (60 + rank) )
+        # Pass 3: Dedicated BM25 exact-match on specific entities / keywords
+        docs_kw = []
+        keywords = expanded.get("search_keywords", "")
+        if isinstance(keywords, list):
+            keywords = " ".join(str(k) for k in keywords)
+        if keywords and isinstance(keywords, str) and keywords.strip():
+            docs_kw = self.bm25_retriever.invoke(keywords.strip())
+            
+        # Step 3: Candidate Fusion with Guaranteed Top-Matches and RRF
         candidate_scores: Dict[str, float] = {}
         candidate_docs: Dict[str, Document] = {}
         
-        for rank_idx, doc in enumerate(docs_orig, 1):
-            key = doc.page_content.strip()[:120]
-            candidate_docs[key] = doc
-            candidate_scores[key] = candidate_scores.get(key, 0.0) + (1.0 / (60.0 + rank_idx))
+        weighted_passes = [
+            (docs_orig, 1.5),  # Persian original query
+            (docs_eng, 1.2),   # English translated query
+            (docs_kw, 2.0)     # Specific keyword / entity match
+        ]
+        
+        for pass_docs, weight in weighted_passes:
+            for rank_idx, doc in enumerate(pass_docs, 1):
+                key = doc.page_content.strip()[:120]
+                if key not in candidate_docs:
+                    candidate_docs[key] = doc
+                candidate_scores[key] = candidate_scores.get(key, 0.0) + (weight / (60.0 + rank_idx))
             
-        for rank_idx, doc in enumerate(docs_bilingual, 1):
-            key = doc.page_content.strip()[:120]
-            if key not in candidate_docs:
-                candidate_docs[key] = doc
-            candidate_scores[key] = candidate_scores.get(key, 0.0) + (1.0 / (60.0 + rank_idx))
-            
-        # Sort candidates by initial fusion score
-        sorted_keys = sorted(candidate_scores.keys(), key=lambda k: candidate_scores[k], reverse=True)
-        candidates = [candidate_docs[k] for k in sorted_keys]
+        # Guarantee top 2 items from each active pass are prioritized
+        guaranteed_keys = []
+        for pass_docs, _ in weighted_passes:
+            for doc in pass_docs[:2]:
+                k = doc.page_content.strip()[:120]
+                if k not in guaranteed_keys:
+                    guaranteed_keys.append(k)
+                    
+        # Sort remaining candidates by RRF score
+        sorted_remaining = sorted(
+            [k for k in candidate_scores.keys() if k not in guaranteed_keys],
+            key=lambda k: candidate_scores[k],
+            reverse=True
+        )
+        final_ordered_keys = guaranteed_keys + sorted_remaining
+        candidates = [candidate_docs[k] for k in final_ordered_keys]
         
         if not rerank or not candidates:
             return [

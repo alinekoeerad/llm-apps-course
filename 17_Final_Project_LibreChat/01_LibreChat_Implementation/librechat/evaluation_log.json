@@ -1,0 +1,322 @@
+[
+  {
+    "question_number": 1,
+    "answer": "ترانسمتا",
+    "reasoning": "متن اشاره می‌کند که لینوس توروالدز پس از کار کردن پیتر در ترنسمتا، به دعوت آن‌ها دانشگاه هلسینکی را ترک کرد تا به این شرکت بپیوندد.",
+    "context_sources": [
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "لینوس توروالدز",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "لینوس توروالدز",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)"
+    ],
+    "question": "پرسش ۱: توروالدز برای کار در چه موسسه‌ای دانشگاه هلسینکی را ترک گفت؟",
+    "question_type": "entity",
+    "elapsed_sec": 3.7
+  },
+  {
+    "question_number": 2,
+    "answer": "آمستردام",
+    "reasoning": "بر اساس متن کتاب «فقط برای تفریح»، آندرو تاننباوم استاد دانشگاه آمستردام است.",
+    "context_sources": [
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "Restaurant List",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "\"Extreme Pornography\"",
+      "Some favorite photos"
+    ],
+    "question": "پرسش ۲: آندرو تاننباوم استاد کدام دانشگاه است؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.04
+  },
+  {
+    "question_number": 3,
+    "answer": "۲",
+    "reasoning": "بر اساس متن منبع لینوس توروالدز، حدود ۲ درصد از هسته لینوکس در سال ۲۰۰۶ توسط توروالدز نوشته شده است.",
+    "context_sources": [
+      "لینوس توروالدز",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "Saint IGNUcius - Richard Stallman",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "لینوکس"
+    ],
+    "question": "پرسش ۳: در سال ۲۰۰۶ چند درصد از هسته لینوکس توسط توروالدز نوشته شد (به عدد)؟",
+    "question_type": "number",
+    "elapsed_sec": 2.35
+  },
+  {
+    "question_number": 4,
+    "answer": "ریچارد استالمن",
+    "reasoning": "متن اشاره می‌کند که بنیاد نرم‌افزارهای آزاد در ماه اکتبر سال ۱۹۸۵ توسط ریچارد استالمن تأسیس شد.",
+    "context_sources": [
+      "نرم‌افزار آزاد",
+      "بنیاد نرم‌افزار آزاد",
+      "بنیاد نرم‌افزار آزاد",
+      "Talks - Richard Stallman",
+      "Talks - Richard Stallman",
+      "2024: May - August Political Notes",
+      "Doggerel - Richard Stallman",
+      "Talks - Richard Stallman",
+      "Palestine Trip",
+      "Talks - Richard Stallman"
+    ],
+    "question": "پرسش ۴: چه کسی بنیاد نرم‌افزارهای آزاد را بنا نهاد؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.25
+  },
+  {
+    "question_number": 5,
+    "answer": "وسچستر کانتی",
+    "reasoning": "بر اساس متن بافتار، ریچارد استالمن در سن ۲۱ سالگی برای شرکتی به نام وسچستر کانتی کار می‌کرد.",
+    "context_sources": [
+      "ریچارد استالمن",
+      "ریچارد استالمن",
+      "ریچارد استالمن",
+      "My Childhood Sweetheart",
+      "Puns - Richard Stallman",
+      "Talks - Richard Stallman",
+      "Stallman Does Dallas - Richard Stallman",
+      "Talks - Richard Stallman",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)"
+    ],
+    "question": "پرسش ۵: ریچارد استالمن در ۲۱ سالگی در کدام شرکت کار می‌کرد؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.4
+  },
+  {
+    "question_number": 6,
+    "answer": "BSD",
+    "reasoning": "بر اساس متن، پروژه BSD که توسط بیل جولیتز بر اساس کد پایه BSD نوشته شده بود، بعدها شاخه‌شاخه شد و نسخه‌های آزاد آن توجه زیادی جلب کرد.",
+    "context_sources": [
+      "پروژه گنو",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "لینوکس و زندگی (جادی)",
+      "نرم‌افزار آزاد",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)"
+    ],
+    "question": "پرسش ۶: یکی از مشهورترین پروژه‌هایی که در ابتدا پروژه‌ی آزاد و آکادمیک بود اما بعد وارد محیط بسته‌ی تجاری شد چه بود؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.32
+  },
+  {
+    "question_number": 7,
+    "answer": "چین",
+    "reasoning": "متن مقاله Reasons not to use LinkedIn ذکر می‌کند که لینکدین پروفایل‌ها را برای چین سانسور می‌کند و سانسور را به نمایندگی از دولت سرکوبگر چین پیاده‌سازی می‌کند.",
+    "context_sources": [
+      "2024: May - August Political Notes",
+      "لینوکس و زندگی (جادی)",
+      "Reasons not to use LinkedIn",
+      "Reasons not to use LinkedIn",
+      "Reasons not to use LinkedIn",
+      "Reasons not to use (i.e., be used by) Facebook",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "Reasons not to use (i.e., be used by) Facebook"
+    ],
+    "question": "پرسش ۷: لینکدین در سانسور کردن حساب‌ها به درخواست چه کشوری مشهور است؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.15
+  },
+  {
+    "question_number": 8,
+    "answer": "OpenStreet Map",
+    "reasoning": "در متن منبع مربوط به دلایل عدم استفاده از گوگل، پیشنهاد شده است که به جای گوگل مپ از OpenStreetMap استفاده شود.",
+    "context_sources": [
+      "2024: May - August Political Notes",
+      "Reasons not to use Google",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "Reasons not to use Google",
+      "Reasons not to use Google",
+      "Reasons not to use Google",
+      "Reasons not to use Google",
+      "What sort of laws would give us real privacy?",
+      "On-line Education"
+    ],
+    "question": "پرسش ۸: ریچارد استالمن پیشنهاد می‌کند به‌جای گوگل مپ از چه سرویسی استفاده کنیم؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.18
+  },
+  {
+    "question_number": 9,
+    "answer": "آزادی اجرا",
+    "reasoning": "بر اساس متن، آزادی صفرم در نرم‌افزار آزاد به عنوان آزادی اجرای برنامه برای هر کاری یا آزادی اجرا شناخته می‌شود.",
+    "context_sources": [
+      "پروژه گنو",
+      "نرم‌افزار آزاد",
+      "Personal Declaration of Richard Stallman and Euclides Mance",
+      "نرم‌افزار آزاد",
+      "Hrant Dink",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "لینوکس و زندگی (جادی)",
+      "نرم‌افزار آزاد",
+      "نرم‌افزار آزاد"
+    ],
+    "question": "پرسش ۹: آزادی صفرم در نرم‌افزار آزاد چه عنوانی دارد؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.93
+  },
+  {
+    "question_number": 10,
+    "answer": "خیر",
+    "reasoning": "متن اشاره می‌کند که نرم‌افزار آزاد می‌تواند رایگان باشد یا در ازای دریافت پول توزیع شود، بنابراین لزوماً رایگان نیست.",
+    "context_sources": [
+      "نرم‌افزار آزاد",
+      "لینوکس و زندگی (جادی)",
+      "RMS's visit in 2000",
+      "Talks - Richard Stallman",
+      "Talks - Richard Stallman",
+      "2024: May - August Political Notes",
+      "نرم‌افزار آزاد",
+      "نرم‌افزار آزاد",
+      "نرم‌افزار آزاد",
+      "لینوکس و زندگی (جادی)"
+    ],
+    "question": "پرسش ۱۰: آیا یک نرم‌افزار آزاد لزوماً رایگان است (بله یا خیر)؟",
+    "question_type": "yes_no",
+    "elapsed_sec": 2.25
+  },
+  {
+    "question_number": 11,
+    "answer": "FHS",
+    "reasoning": "بر اساس متن منبع لینوکس و زندگی جادی، استاندارد ناظر بر فایل‌ها و دایرکتوری‌ها به اختصار FHS نامیده می‌شود.",
+    "context_sources": [
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "لینوکس و زندگی (جادی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "لینوکس و زندگی (جادی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "لینوکس و زندگی (جادی)"
+    ],
+    "question": "پرسش ۱۱: استاندارد ناظر بر فایل‌ها و دایرکتوری‌ها به‌اختصار چه نامیده می‌شود؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.27
+  },
+  {
+    "question_number": 12,
+    "answer": "رزومه",
+    "reasoning": "بر اساس متن منبع لینوکس و زندگی (جادی)، اولین ریپلای به ایمیل درخواست کار کلمه رزومه است.",
+    "context_sources": [
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "Stallman Does Dallas - Richard Stallman",
+      "Personal Declaration of Richard Stallman and Euclides Mance",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)"
+    ],
+    "question": "پرسش ۱۲: اولین ریپلای به ایمیل درخواست کار چیست؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.19
+  },
+  {
+    "question_number": 13,
+    "answer": "پروجکشن بایاس",
+    "reasoning": "متن مربوط به جادی (لینوکس و زندگی) به پدیده‌ای به نام پروجکشن بایاس اشاره می‌کند که در آن انسان فکر می‌کند فردا نیز دقیقاً همین علایق و انگیزه امروز را خواهد داشت.",
+    "context_sources": [
+      "لینوکس و زندگی (جادی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "Business-Supremacy Treaties (called \"free trade\")",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)"
+    ],
+    "question": "پرسش ۱۳: اگر امروز که از شنبه ورزش می‌کنم در واقع دچار چه بایاسی شده‌ایم؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.45
+  },
+  {
+    "question_number": 14,
+    "answer": "برنامه‌نویسی",
+    "reasoning": "متن اشاره می‌کند که اشتباه رایج برنامه‌نویس‌های تازه‌کار این است که برنامه‌نویسی را با یاد گرفتن کد نوشتن به یک زبان خاص اشتباه می‌گیرند و توصیه می‌کند دنبال یاد گرفتن برنامه‌نویسی باشیم.",
+    "context_sources": [
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "How I do my Computing",
+      "How I do my Computing",
+      "How I do my Computing",
+      "2024: May - August Political Notes",
+      "How I do my Computing",
+      "لینوکس و زندگی (جادی)"
+    ],
+    "question": "پرسش ۱۴: دنبال یاد گرفتن کدوم یکی باشیم: برنامه‌نویسی یا دستور زبان یک زبان خاص؟",
+    "question_type": "entity",
+    "elapsed_sec": 2.49
+  },
+  {
+    "question_number": 15,
+    "answer": "آگهی‌های شغلی‌اش",
+    "reasoning": "متن مربوط به جادی اشاره می‌کند که برای دانستن نیازهای آینده‌ی گوگل، باید به آگهی‌های شغلی‌اش نگاه کنیم.",
+    "context_sources": [
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "Reasons not to use Google",
+      "Reasons not to use Google",
+      "2024: May - August Political Notes",
+      "Reasons not to use Google",
+      "Reasons not to use Google",
+      "Reasons not to use Google",
+      "Reasons not to use Discord",
+      "لینوکس و زندگی (جادی)"
+    ],
+    "question": "پرسش ۱۵: اگه هدف‌مون اینه که بریم گوگل کار کنیم اول از همه چه‌چیزی رو سرچ کنیم؟",
+    "question_type": "entity",
+    "elapsed_sec": 4.05
+  },
+  {
+    "question_number": 16,
+    "answer": "کنجکاوی",
+    "reasoning": "در بیانیه هکرها (مانیفست هکر)، نویسنده (منتور) صراحتاً جرم خود را کنجکاوی بیان کرده است.",
+    "context_sources": [
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "2024: May - August Political Notes",
+      "2024: May - August Political Notes",
+      "لینوکس و زندگی (جادی)",
+      "لینوکس و زندگی (جادی)",
+      "فقط برای تفریح (داستان یک انقلاب اتفاقی)",
+      "On Hacking - Richard Stallman",
+      "لینوکس و زندگی (جادی)",
+      "On Hacking - Richard Stallman"
+    ],
+    "question": "پرسش ۱۶: در بیانیه‌ی هکرها گفته شده که جرم آن‌ها در یک کلمه چیست؟",
+    "question_type": "entity",
+    "elapsed_sec": 40.98
+  }
+]

@@ -119,7 +119,7 @@ def answer_question(
     retriever: AdvancedLibreRetriever,
     rag_chain = None,
     question_number: Optional[int] = None,
-    top_k: int = 8,
+    top_k: int = 10,
     rerank: bool = False
 ) -> Dict[str, Any]:
     """
@@ -139,7 +139,7 @@ def answer_question(
         match = re.search(r"پرسش\s*(\d+)", query)
         question_number = int(match.group(1)) if match else 0
         
-    # Step 1: Hybrid Retrieval (top_k=8 for high coverage without noise)
+    # Step 1: Hybrid Retrieval (top_k=10 for high recall across all 4 sources)
     retrieved_items = retriever.retrieve(query, top_k=top_k, rerank=rerank)
     context_str = format_context_docs(retrieved_items)
     
