@@ -1,7 +1,8 @@
-# Output Parsers
+# فصل ۱۵: پردازش خروجی‌ها (Output Parsers)
 
-Structuring LLM outputs (JSON, Structured Outputs).
+ابزارها و تکنیک‌های تبدیل متن خام مدل‌های زبانی به انواع داده‌ای استاندارد، ساختاریافته و قابل پردازش در اپلیکیشن‌ها (Strings, Lists, JSON, Pydantic).
 
-## 📂 Sub-Topics
+## 📂 بخش‌ها و سرفصل‌ها
 
-- **[Json And Structured Output](./01_JSON_and_Structured_Output)**
+- **[بخش ۱: خروجی‌های ساختاریافته و JSON (01_JSON_and_Structured_Output)](./01_JSON_and_Structured_Output)**
+  - درس اول: مبانی پردازش خروجی (`StrOutputParser`, `CommaSeparatedListOutputParser`, `partial_variables`)

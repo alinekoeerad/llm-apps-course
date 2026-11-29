@@ -1,6 +1,15 @@
-# Json And Structured Output
+# بخش ۱: خروجی‌های ساختاریافته و JSON (JSON and Structured Output)
 
-Codes and exercises for this sub-topic.
+این پوشه شامل کدهای آموزشی، نوت‌بوک‌ها و تمرین‌های پردازش و ساختاردهی خروجی مدل‌های زبانی در LangChain است.
 
-## Scripts
-- (To be added)
+---
+
+## 🗂️ فهرست درسنامه‌ها و نت‌بوک‌ها
+
+### ۱. [`01_output_parsers_basics.ipynb`](./01_output_parsers_basics.ipynb)
+* **مفاهیم اصلی:**
+  * چالش تولید متن خام توسط LLM در برابر نیاز اپلیکیشن‌ها به داده‌های ساختاریافته و نوع‌دار (Typed Data).
+  * آناتومی خروجی مدل‌های چت مدرن و تفاوت ساختاری شیء `AIMessage` (شامل `content`، `response_metadata`، توکن‌ها) با انواع داده‌ای پایتون.
+  * استخراج تمیز رشته متنی با **`StrOutputParser`** در انتهای زنجیره‌های LCEL.
+  * تولید و اعتبارسنجی خروجی‌های لیستی با **`CommaSeparatedListOutputParser`** و سازوکار تزریق متغیر دستورالعمل قالب‌بندی (`get_format_instructions`).
+  * بهینه‌سازی پرامپت‌ها با **متغیرهای نیمه‌پر (`partial_variables` و متد `.partial()`)** جهت فیکس کردن دستورالعمل‌های استاتیک و ساده‌سازی فراخوانی زنجیره‌ها با ورودی‌های پویا.
