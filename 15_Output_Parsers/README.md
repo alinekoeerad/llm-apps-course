@@ -6,3 +6,4 @@
 
 - **[بخش ۱: خروجی‌های ساختاریافته و JSON (01_JSON_and_Structured_Output)](./01_JSON_and_Structured_Output)**
   - درس اول: مبانی پردازش خروجی (`StrOutputParser`, `CommaSeparatedListOutputParser`, `partial_variables`)
+  - درس دوم: خروجی JSON و مهار اسکیما (`JsonOutputParser`, `Schema Enforcement`, `JSON Mode`)
