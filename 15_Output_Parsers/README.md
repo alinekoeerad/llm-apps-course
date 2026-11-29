@@ -8,3 +8,4 @@
   - درس اول: مبانی پردازش خروجی (`StrOutputParser`, `CommaSeparatedListOutputParser`, `partial_variables`)
   - درس دوم: خروجی JSON و مهار اسکیما (`JsonOutputParser`, `Schema Enforcement`, `JSON Mode`)
   - درس سوم: خروجی ساختاریافته با پایدانتیک (`PydanticOutputParser`, `BaseModel`, `Nested Structures`)
+  - درس چهارم: خروجی بدون پارسر (`.with_structured_output()`, Native Tool Calling, Retry & Resilience)

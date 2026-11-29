@@ -34,4 +34,19 @@
   * ساختاردهی خروجی با **`PydanticOutputParser`** و دسترسی مستقیم نقطه‌ای (`dot-notation`) به صفات و انجام محاسبات ریاضی.
   * پشتیبانی از **ساختارهای تو در تو (Nested Pydantic Models)** جهت مدل‌سازی روابط سلسله‌مراتبی داده‌ها (مانند شیء `Director` در دل شیء `MovieWithDirector`).
 
+---
+
+### ۴. [`04_structured_output_without_parser.ipynb`](./04_structured_output_without_parser.ipynb)
+* **مفاهیم اصلی:**
+  * محدودیت‌های `PydanticOutputParser`: هزینه توکن بالای تزریق `format_instructions` و ریسک شکنندگی خروجی متنی در مدل‌های ضعیف‌تر.
+  * استخراج مستقیم ساختاریافته با متد استاندارد **`chat_model.with_structured_output(Schema)`** با اتکا به قابلیت ذاتی Tool Calling و Function Calling در سطح API مدل‌های مدرن.
+  * حذف کامل پارسر از انتهای زنجیره (`prompt | structured_llm`) و ایجاد پرامپت‌های بسیار تمیز و بهینه بدون نیاز به دستورالعمل‌های قالب‌بندی.
+  * **پیاده‌سازی ۳ استراتژی کلیدی مدیریت خطای مدل‌ها (Error Handling Strategies):**
+    1. **پیشگیری (Prevention):** مهندسی توضیحات فیلدها (`description`) در Pydantic به عنوان ریزپرامپت‌های راهنما و گاردریل‌های رفتاری (مثال: تنظیم خودکار `age = 0` در صورت عدم ذکر سن در متن).
+    2. **مدیریت خطا (Safe Execution):** کپسوله‌سازی فراخوانی در بلوک `try-except` جهت جلوگیری از کرش کل اپلیکیشن و بازگرداندن داده‌های پیش‌فرض امن (Fallback Pattern).
+    3. **تلاش مجدد (Retry Logic):** اعمال `.with_retry(stop_after_attempt=3)` برای مقابله خودکار با خطاهای تصادفی و نوسانات گذرای شبکه.
+  * مقایسه جامع فنی بین `PydanticOutputParser` و `.with_structured_output()` از منظر هزینه، سرعت، قابلیت اتکا و پیش‌نیازهای مدل.
+
+
+
 
